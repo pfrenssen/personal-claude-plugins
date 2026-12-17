@@ -1,6 +1,6 @@
 ---
 name: issue-posts
-description: Writes issue summaries, and issue and merge request comments, in Pieter's voice. Use when drafting or rewriting an issue summary, comment, review or reply that is posted under Pieter's name, such as on drupal.org.
+description: Writes issue summaries, and issue and merge request comments, in Pieter's voice. Use when drafting or rewriting an issue summary, comment, review or reply that is posted under Pieter's name, such as on drupal.org, also when another skill drafts or files it and sets its format.
 ---
 
 # Write an issue summary or comment in Pieter's voice

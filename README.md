@@ -30,7 +30,7 @@ Writes text that is posted under Pieter's name in Pieter's own voice.
 
 | Component | Purpose |
 |---|---|
-| `voice:issue-posts` skill | Writes issue summaries, and issue and merge request comments, in Pieter's voice, with real posts as examples for each kind of post. Triggered when an issue summary, comment, review or reply is drafted or rewritten. |
+| `voice:issue-posts` skill | Writes issue summaries and comments in Pieter's voice. |
 
 The voice was taken from the comments of drupal.org user `pfrenssen` posted
 between February 2025 and 9 August 2026, and the issue summaries posted between
